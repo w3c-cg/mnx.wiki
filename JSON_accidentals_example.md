@@ -1,15 +1,15 @@
-Proposed JSON encoding of our [Accidentals example document](https://w3c.github.io/mnx/docs/mnx-reference/examples/accidentals/):
+Proposed JSON encoding of our [Styling elements (basic) example document](https://w3c.github.io/mnx/docs/mnx-reference/examples/style-element-basic/):
 
 ```json
 {
     "global": {
         "measures": [
             {
-                "key": {"fifths": -2},
                 "time": {"signature": "4/4"}
-            },
-            {},
-            {}
+            }
+        ],
+        "styles": [
+            {"selector": "note", "color": "#0080FF"}
         ]
     },
     "parts": {
@@ -26,74 +26,28 @@ Proposed JSON encoding of our [Accidentals example document](https://w3c.github.
                                     "type": "event",
                                     "value": "/4",
                                     "notes": [
-                                        {"pitch": "F4"}
+                                        {"pitch": "C5"}
                                     ]
                                 },
                                 {
                                     "type": "event",
                                     "value": "/4",
                                     "notes": [
-                                        {"pitch": "G4"}
+                                        {"pitch": "E5"}
                                     ]
                                 },
                                 {
                                     "type": "event",
                                     "value": "/4",
                                     "notes": [
-                                        {"pitch": "G#4", "accidental": "sharp"}
+                                        {"pitch": "G5"}
                                     ]
                                 },
                                 {
                                     "type": "event",
                                     "value": "/4",
                                     "notes": [
-                                        {"pitch": "A4"}
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "content": [
-                        {
-                            "type": "sequence",
-                            "content": [
-                                {
-                                    "type": "event",
-                                    "value": "/2",
-                                    "notes": [
-                                        {"pitch": "B4"}
-                                    ]
-                                },
-                                {
-                                    "type": "event",
-                                    "value": "/4",
-                                    "notes": [
-                                        {"pitch": "Db5", "accidental": "flat"}
-                                    ]
-                                },
-                                {
-                                    "type": "event",
-                                    "value": "/4",
-                                    "notes": [
-                                        {"pitch": "Db5"}
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "content": [
-                        {
-                            "type": "sequence",
-                            "content": [
-                                {
-                                    "type": "event",
-                                    "value": "/1",
-                                    "notes": [
-                                        {"pitch": "D5", "accidental": "natural"}
+                                        {"pitch": "C6"}
                                     ]
                                 }
                             ]
